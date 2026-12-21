@@ -6,7 +6,7 @@
 # from Railway-injected env vars ($PORT, $RAILWAY_PUBLIC_DOMAIN).
 FROM headscale/headscale:v0.29.8@sha256:f549a444481d7ab0ad8b506a7ee43cadb00001a20fbaec34b56f8ccb136735e0 AS upstream
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache ca-certificates tzdata
 
